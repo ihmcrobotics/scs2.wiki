@@ -11,5 +11,11 @@ By default, SCS 2 defines a small set of predefined `YoComposite`s that are:
 
 The use of `YoComposite`s instead of `YoVariable`s when searching control variables greatly reduces the size of the search result.
 
+Search example when searching for `YoVariable`s:
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/SearchYoVariable_1.png" alt="YoVariable search example" width="500"/></div>
+
+Same keywords but searching for `YoTuple3D`s:
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/SearchYoTuple3D_1.png" alt="YoVariable search example" width="500"/></div>
+
 # How to create a new YoComposite?
 # Features available with YoComposite?
