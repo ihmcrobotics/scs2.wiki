@@ -52,6 +52,6 @@ Modify the column field for each component as follows:
 Now save the modifications and close the editor. Create 3 charts:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_12.png" alt="Create 3 charts" width="500"/></div>
 Search for any spine composite, then drag and drop a composite in the first chart:
-<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_13.gif" alt="Create 3 charts" width="500"/></div>
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_13.gif" alt="Create 3 charts" width="700"/></div>
 Additional preferred configurations can be added to the same `YoComposite` in which case when plotting the composite a popup window will request which configuration to use:
-<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_14.gif" alt="Create 3 charts" width="500"/></div>
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_14.gif" alt="Create 3 charts" width="700"/></div>
