@@ -18,3 +18,5 @@ Let's name the new graphic "Right foot force":
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoGraphic_5.png" alt="Select YoArrowFX3D" width="500"/></div>
 Click _Create_. A new editor becomes available on the right side while a new blue arrow appears in the 3D view:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoGraphic_6.png" alt="Select YoArrowFX3D" width="700"/></div>
+
+Note the presence of a check mark <img src="https://github.com/ihmcrobotics/simulation-construction-set-2/blob/master/src/session-visualizer/resources/icons/valid-icon.png" alt="Check mark" width="20"/> for most fields. This helps identifying whether a field is properly filled or not, in which case the check mark becomes <img src="https://github.com/ihmcrobotics/simulation-construction-set-2/blob/master/src/session-visualizer/resources/icons/invalid-icon.png" alt="Check mark" width="20"/>
