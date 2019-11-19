@@ -1,5 +1,6 @@
 <ul>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Home">Home</a></li>
+  <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Session">Session</a>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/YoComposite">YoComposite</a>
     <ul>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/How-to-create-a-YoComposite-pattern">How to create a pattern</a>
