@@ -1,5 +1,6 @@
-In addition to enable searching for composites, a `YoComposite` can also declare a preferred chart configuration that simplifies the process of plotting multiple `YoVariable`s.
-Going back to our example with the spine composite for Atlas, open the composite editor dialog and add a preferred chart configuration:
+In addition to enable searching for composites, a pattern can also declare a preferred chart configuration that simplifies the process of plotting multiple `YoVariable`s.
+
+Going back to our example with the spine composite for Atlas, open the `YoComposite` pattern editor dialog and add a preferred chart configuration:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_9.png" alt="Add chart configuration" width="500"/></div>
 
 Let's name this first configuration "Horizontal":
