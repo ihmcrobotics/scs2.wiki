@@ -9,7 +9,7 @@ Using this pattern, SCS 2 can then search throughout all the control variables a
 
 By default, SCS 2 defines a small set of predefined patterns that are:
 - _YoTuple2D_ representing a 2D point/vectors. Component identifiers: _x_, and _y_.
-- _YoTuple3D_ representing a 3D point/vectors. Component identifiers: _x_, _y_, _z_.
+- _YoTuple3D_ representing a 3D point/vectors. Component identifiers: _x_, _y_, and _z_.
 - _YoQuaternion_ representing a quaternion. Component identifiers: _qx_, _qy_, _qz_, and _qs_.
 - _YoYawPitchRoll_ representing an orientation described as the yaw, pitch and roll angles. Component identifiers: _yaw_, _pitch_, and _roll_.
 
