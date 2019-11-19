@@ -20,37 +20,49 @@ Same keywords but searching for `YoTuple3D`s:
 # How to create a new `YoComposite`?
 SCS 2 comes an editor for creating new `YoComposite`s accessible from the menu:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Menu_YoCompositePatternProperties_1.png" alt="YoCompositePattern menu item" width="500"/></div>
+
 This open the following dialog:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Editor_YoCompositePattern_1.png" alt="YoCompositePattern editor" width="500"/></div>
 
 Let's create a new `YoComposite` for the spine joints of Atlas. Start by clicking _Add..._:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_1.png" alt="Add button" width="500"/></div>
+
 Enter the name of composite, we will call it Spine in this example:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_2.png" alt="Set name" width="500"/></div>
+
 The names for the joints are: back_bkz, back_bky, and back_bkx which is what we will use for the component identifiers, i.e. the pattern of the composite. Add the identifiers using the "plus" button:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_3.png" alt="Add identifier button" width="500"/></div>
+
 and name them after each joint to obtain the result:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_4.png" alt="Spine joint identifiers" width="500"/></div>
+
 Now save:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_5.png" alt="Save button" width="500"/></div>
+
 The new composite is now available in the search panel:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_6.png" alt="Spine target" width="500"/></div>
+
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_7.png" alt="Search spine" width="300"/></div>
 
 Note the check for enabling cross-registry search:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_8.png" alt="Cross-registry checkbox" width="500"/></div>
+
 This optional feature, when enables, consider `YoComposite`s that have their components registered across multiple `YoVariableRegistry`s. This feature however is more computationally expensive especially for composites with a few identifiers which is why it is disabled by default.
 
 # Additional features available with `YoComposite`
 In addition to enable searching for composites, a `YoComposite` can also declare a preferred chart configuration that simplifies the process of plotting multiple `YoVariable`s.
 Going back to our example with the spine composite for Atlas, open the composite editor dialog and add a preferred chart configuration:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_9.png" alt="Add chart configuration" width="500"/></div>
+
 Let's name this first configuration "Horizontal":
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_10.png" alt="Name configuration" width="500"/></div>
+
 Modify the column field for each component as follows:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_11.png" alt="Set column fields" width="500"/></div>
+
 Now save the modifications and close the editor. Create 3 charts:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_12.png" alt="Create 3 charts" width="500"/></div>
+
 Search for any spine composite, then drag and drop a composite in the first chart:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_13.gif" alt="Create 3 charts" width="700"/></div>
 
