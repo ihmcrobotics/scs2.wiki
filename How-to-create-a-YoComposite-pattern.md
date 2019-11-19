@@ -1,4 +1,4 @@
-SCS 2 comes an editor for creating new `YoComposite`s accessible from the menu:
+SCS 2 comes an editor for creating new patterns to search for custom `YoComposite`s. It is accessible from the menu:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Menu_YoCompositePatternProperties_1.png" alt="YoCompositePattern menu item" width="500"/></div>
 
 This open the following dialog:
