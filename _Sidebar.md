@@ -11,6 +11,10 @@
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/YoGraphic">YoGraphic</a>
     <ul>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/How-to-create-a-YoGraphic">How to create a YoGraphic</a>
+        <ul>
+          <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/YoArrowFX3D-example">YoArrowFX3D</a>
+        </ul>
+      </li>
     </ul>
   </li>
 </ul>
