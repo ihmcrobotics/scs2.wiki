@@ -23,6 +23,3 @@ The new composite is now available in the search panel:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_6.png" alt="Spine target" width="500"/></div>
 
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_7.png" alt="Search spine" width="300"/></div>
-
-Note the check for enabling cross-registry search:
-<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/Create_SpineYoComposite_8.png" alt="Cross-registry checkbox" width="500"/></div>
