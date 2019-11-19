@@ -18,9 +18,3 @@ Same keywords but searching for `YoTuple3D`s:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/SearchYoTuple3D_1.png" alt="YoTuple3D search example" width="500"/></div>
 
 This optional feature, when enables, consider `YoComposite`s that have their components registered across multiple `YoVariableRegistry`s. This feature however is more computationally expensive especially for composites with a few identifiers which is why it is disabled by default.
-
-# Save/Load `YoComposite`
-Upon closing the application, SCS 2 will automatically saves your custom `YoComposite` patterns such that the next time a session for the same robot and same controller is opened, they are automatically loaded. You can find the save file in: `/home/SCS2/Configurations/RobotName/ControllerName/YoComposite.scs2.yoComposite`.
-
-However, if desired, `YoComposite` patterns can be loaded/saved at any moment:
-<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoComposites/SaveYoCompositePatterns_1.png" alt="Save YoComposite patterns" width="500"/></div>
