@@ -8,7 +8,7 @@ Click on _Open session.._ to open a file explorer. A log session will automatica
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/Sessions/LogSession_3.gif" alt="Loading log" width="700"/></div>
 
 Once the session started, the dialog becomes as follows:
-<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/Sessions/LogSession_5.gif" alt="New dialog controls" width="700"/></div>
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/Sessions/LogSession_5.png" alt="New dialog controls" width="700"/></div>
 
 The dialog offers the following additional functionalities:
 <ol>
