@@ -1,10 +1,13 @@
 <ul>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Home">Home</a></li>
+  <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/GUI-controls">GUI Controls</a>
+  </li>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Session">Session</a>
     <ul>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Remote-session">Remote session</a>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Log-session">Log session</a>
     </ul>
+  </li>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/YoComposite">YoComposite</a>
     <ul>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/How-to-create-a-YoComposite-pattern">How to create a pattern</a>
