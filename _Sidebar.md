@@ -1,6 +1,9 @@
 <ul>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Home">Home</a></li>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/GUI-controls">GUI Controls</a>
+    <ul>
+      <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/3D-viewport-navigation">3D navigation</a>
+    </ul>
   </li>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Session">Session</a>
     <ul>
