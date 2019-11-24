@@ -3,6 +3,7 @@
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/GUI-controls">GUI Controls</a>
     <ul>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Session-controls">Session controls</a>
+      <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Menu-bar">Menu bar</a>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/2D-plotter-navigation">2D navigation</a>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/3D-viewport-navigation">3D navigation</a>
     </ul>
