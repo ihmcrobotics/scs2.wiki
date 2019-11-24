@@ -21,8 +21,10 @@ The bottom section of the side pane allows for saving variables under categories
 
 Variables can be added by dragging and dropping from the search area to a `YoEntry` tab.
 
+<img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/SidePane_6.gif" alt="Drag and drop to YoEntry" width="700"/>
+
 Each tab comes with the following context menu:
-<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/SidePane_6.png" alt="YoEntry context menu" width="200"/></div>
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/SidePane_7.png" alt="YoEntry context menu" width="200"/></div>
 
 1. _Add before_: Adds a new tab right before the active tab.
 2. _Add after_: Adds a new tab right after the active tab.
