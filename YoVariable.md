@@ -11,4 +11,4 @@ Implementations of `YoVariable`s are:
 
 `YoVariable`s represent the core of the visualization for SCS and enable the visualization of any internal state of a controller/module.
 
-The source code is available here: <a href="https://github.com/ihmcrobotics/ihmc-yovariables"> IHMC YoVriables</a>
+The source code is available here: <a href="https://github.com/ihmcrobotics/ihmc-yovariables"> IHMC YoVariables</a>
