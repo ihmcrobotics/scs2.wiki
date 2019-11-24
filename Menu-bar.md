@@ -23,7 +23,7 @@ This page summarizes the controls available in the menu bar:
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/angle-double-right.png" alt="Go to outpoint icon" width="25"/>: Sets the current index to outpoint.
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/step-backward.png" alt="Set inpoint icon" width="25"/>: Sets the inpoint to be at the current index.
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/step-forward.png" alt="Set outpoint icon" width="25"/>: Sets the outpoint to be at the current index.
-- Run at real-time rate: Enforce a running session to run no faster than real-time. This option is unavailable with remote session as the server drives the rate at which the session runs.
+- _Run at real-time rate_: Enforce a running session to run no faster than real-time. This option is unavailable with remote session as the server drives the rate at which the session runs.
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/tachometer.png" alt="Playback real-time rate icon" width="25"/>: Indicate the speed at which to play back the buffered data as a factor of real-time rate.
 
 ### Data Buffer
@@ -39,3 +39,18 @@ This page summarizes the controls available in the menu bar:
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/floppy-o.png" alt="Save icon" width="25"/>: Save current `YoComposite` patterns to a _*.scs2.yoComposite_ file.
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/refresh.png" alt="Refresh icon" width="25"/>: Refresh the `YoComposite` using the current patterns.
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/edit.png" alt="Properties icon" width="25"/>: Open the `YoComposite` pattern editor.
+
+### YoChart
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/MenuControls_7.png" alt="Data Buffer menu" width="150"/></div>
+
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/folder-open-o.png" alt="Load icon" width="25"/>: Load a chart group configuration from a _*.scs2.chart_ file in the current window.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/floppy-o.png" alt="Save icon" width="25"/>: Save the current chart group configuration from the current window to a _*.scs2.chart_ file.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/share-square-o.png" alt="New chart window" width="25"/>: Open a new window for displaying additional charts.
+
+### YoGraphic
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/MenuControls_8.png" alt="Data Buffer menu" width="150"/></div>
+
+- _Overhead Plotter_: Toggle the plotter 2D where `YoGraphicFX2D`s are displayed.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/folder-open-o.png" alt="Load icon" width="25"/>: Load `YoGraphic`s from a _*.scs2.yoGraphic_ file.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/floppy-o.png" alt="Save icon" width="25"/>: Save the current `YoGraphic`s to a _*.scs2.yoGraphic_ file.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/edit.png" alt="Properties icon" width="25"/>: Open the `YoGraphic` pattern editor.
