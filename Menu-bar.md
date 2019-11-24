@@ -10,7 +10,7 @@ This page summarizes the controls available in the menu bar:
 ### Session
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/MenuControls_3.png" alt="Session menu" width="150"/></div>
 
-- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/access-point-network.png" alt="Remote session icon" width="25"/>: Opens a new dialog with new controls to start/stop a remote session.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/wifi.png" alt="Remote session icon" width="25"/>: Opens a new dialog with new controls to start/stop a remote session.
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/server.png" alt="Log session icon" width="25"/>: Opens a new dialog with new controls to start/stop a remote session.
 
 ### Run
