@@ -1,5 +1,6 @@
 <ul>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Home">Home</a></li>
+  <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/YoVariable">YoVariables</a>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/GUI-controls">GUI Controls</a>
     <ul>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Main-window">Main window</a>
