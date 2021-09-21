@@ -7,7 +7,7 @@ Implementations of `YoVariable`s are:
 - `YoEnum<E>`
 - `YoLong`
 
-`YoVariable`s can be registered in `YoVariableRegistry`s, allowing to organize them a tree-like structure. When creating a controller or module, all its control variables can be accessed, allowing for visualization, upon the condition that the main controller registry is made accessible.
+`YoVariable`s can be registered in `YoRegistry`s, allowing to organize them a tree-like structure. When creating a controller or module, all its control variables can be accessed, allowing for visualization, upon the condition that the main controller registry is made accessible.
 
 `YoVariable`s represent the core of the visualization for SCS and enable the visualization of any internal state of a controller/module.
 
