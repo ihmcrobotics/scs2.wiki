@@ -1,11 +1,8 @@
 Let's create a new force vector for the right foot. Start by clicking _Add..._:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoGraphic_3.png" alt="Add YoVariable" width="500"/></div>
 
-In the new dialog, select _YoArrowFX3D_:
+In the new dialog, select _Arrow_ in the 3D Graphics section and name it "Right foot force":
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoArrowFX3D_1.png" alt="Select YoArrowFX3D" width="500"/></div>
-
-Let's name the new graphic "Right foot force":
-<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoArrowFX3D_2.png" alt="Select YoArrowFX3D" width="500"/></div>
 
 Click _Create_. A new editor becomes available on the right side while a new blue arrow appears in the 3D view:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoArrowFX3D_3.png" alt="Select YoArrowFX3D" width="700"/></div>
