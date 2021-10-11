@@ -9,5 +9,5 @@ To show or hide the 2D plotter, go to menu _YoGraphic > Overhead Plotter_:
 - Left click and drag to translate:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/Plotter2DNavigation_3.gif" alt="Translate" width="700"/></div>
 
-- Right click and drag up/down to zoom in/out respectively:
+- The mouse wheel is used to zoom in and out:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/Plotter2DNavigation_4.gif" alt="Zoom in/out" width="700"/></div>
