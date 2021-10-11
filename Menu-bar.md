@@ -5,6 +5,13 @@ This page summarizes the controls available in the menu bar:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/MenuControls_2.png" alt="File menu" width="150"/></div>
 
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/camera.png" alt="Snapshot icon" width="25"/>: Take a snapshot of the GUI.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/video-camera.png" alt="Export video icon" width="25"/>: Capture a video of the 3D view.
+- <img src="https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/128/folder-open-o.png" alt="Load configuration icon" width="25"/>: Load a previously saved configuration of the GUI.
+- <img src="https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/128/folder-open-o.png" alt="Load default configuration icon" width="25"/>: Load the default of the GUI.
+- <img src="https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/128/floppy-o.png" alt="Save configuration icon" width="25"/>: Save the current GUI configuration to file.
+- <img src="https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/128/floppy-o.png" alt="Save default configuration icon" width="25"/>: Save the current GUI configuration as the default configuration. The default configuration is automatically loaded at startup.
+- <img src="https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/128/upload.png" alt="Export data" width="25"/>: Exports data to file.
+- <img src="https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/128/download.png" alt="Import data" width="25"/>: Imports data previously exported.
 - <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Octicons-sign-in.svg" alt="Exit icon" width="25"/>: Close the application.
 
 ### Session
@@ -30,7 +37,10 @@ This page summarizes the controls available in the menu bar:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/MenuControls_5.png" alt="Data Buffer menu" width="150"/></div>
 
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/crop.png" alt="Crop data buffer icon" width="25"/>: Crop the buffer to retain only the data with the in and out points.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/erase.png" alt="Flush old buffer icon" width="25"/>: Thoroughly erase buffer data that is outside of the active range, i.e. outside the bounds defined by the current in-point and out-point indices.
 - <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/tachometer.png" alt="Resize data buffer icon" width="25"/>: Resize the buffer conserving if possible the current data stored.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/filter.png" alt="Record tick period icon" width="25"/>: Sets the period at which data is to be recorded in the buffer. The period is defined in number of session tick, e.g. a value of 2 will result in recording only every other tick, so recording only half the data over time.
+- <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/128/numeric.png" alt="Number precision icon" width="25"/>: Defines the displayed precision in the GUI for double values. A value of 3 indicates that 3 digits after the decimal should be displayed.
 
 ### YoComposite
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/MenuControls_6.png" alt="Data Buffer menu" width="150"/></div>
