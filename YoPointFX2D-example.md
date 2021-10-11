@@ -1,11 +1,8 @@
 Let's create a new point that highlights position of the center of mass. Start by clicking _Add..._:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoGraphic_3.png" alt="Add YoGraphic" width="500"/></div>
 
-In the new dialog window, select _YoPointFX2D_:
+In the new dialog window, select _Point_ in the 2D Graphics section and name it "Center of Mass":
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoPointFX2D_1.png" alt="New YoPointFX2D" width="300"/></div>
-
-Let's name the new graphic "Center of Mass":
-<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoPointFX2D_2.png" alt="Name YoPointFX2D" width="500"/></div>
 
 Click Create. A new editor becomes available on the right side while a new blue point appears in the 2D view:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/YoGraphics/CreateYoPointFX2D_3.png" alt="Create YoPointFX2D" width="700"/></div>
