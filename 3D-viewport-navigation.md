@@ -14,6 +14,9 @@ This page summarize the controls available to navigate in the 3D viewport:
 - Right click on any 3D graphic to obtain a context menu proposing to start/stop tracking it:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/Viewport3DNavigation_5.gif" alt="Ray cast translation" width="700"/></div>
 
+- Right click and drag to rotate the camera about itself:
+<div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/Viewport3DNavigation_6.gif" alt="Camera self rotate" width="700"/></div>
+
 ### Keyboard shortcuts:
 Note that keyboard navigation shortcuts work only when the 3D viewport is in focus, i.e. the last GUI element to have been clicked.
 - A/D to translate left/right in camera coordinates.
