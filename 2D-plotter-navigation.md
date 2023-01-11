@@ -13,5 +13,5 @@ To show or hide the 2D plotter, go to menu _YoGraphic > Overhead Plotter_:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/Plotter2DNavigation_4.gif" alt="Zoom in/out" width="700"/></div>
 
 ### Tracking coordinates:
-Coordinates declared as `YoVariable`s can be tracked by the plotter camera. Go to menu _YoGraphic > Plotter options..._:
+Coordinates declared as `YoVariable`s can be tracked by the plotter camera. Go to menu _YoGraphic > Plotter options..._. In the following example, we toggle tracking of the robot's center of mass xy-coordinates:
 <div><img src="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/images/GUIControls/Plotter2D_trackingCoordinates.gif" alt="Tracking" width="700"/></div>
