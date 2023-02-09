@@ -1,3 +1,4 @@
 # Ubuntu:
 - Failed to load module "canberra-module" warning in the console view, install the canberra-module: `apt install libcanberra-gtk-module`
 - WARNING: System can't support ConditionalFeature.SCENE3D: One option is to add the JVM argument `-Dprism.forceGPU=true`, see: https://stackoverflow.com/questions/30288837/warning-system-cant-support-conditionalfeature-scene3d-vmware-ubuntu
+- Frame rate drop when opening multiple windows: issue being addressed on the JavaFX side, current workaround (not tested yet): Use *both* `-Dprism.vsync=false` and environment variable `__GL_SYNC_TO_VBLANK=0` (see issue https://bugs.java.com/bugdatabase/view_bug.do?bug_id=8291958).
