@@ -38,5 +38,5 @@
       </li>
     </ul>
   </li>
-<li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Known-Issues">Known Issues</a>
+<li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Known-Issues-and-workaround">Known Issues and workaround</a>
 </ul>
