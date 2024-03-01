@@ -1,15 +1,14 @@
-# SCS2 Charts Tutorial
+# SCS2 General Controls
 
 This page is a summary of the following tutorial video: [General Controls with Nadia](https://drive.google.com/file/d/1GMKtoI3Tn10nUml-v3PLI6UKrh9Q5S3U/view?usp=drive_link)
-
 
 ## Introduction
 This tutorial covers the general controls for SCS2, focusing on charts without going too deep into details. The examples use a log loaded of Nadia, but the controls apply to remote visualization, logs, or simulations alike.
 
 ## Getting Started with Data Buffer
-- **Enable Yo Fuzzy Search**: Allows saving GUI configurations for later use. Example: exporting a graph setup for future loading. Note that Fuzzy Search adds robustness to variable name changes but is disabled by default to save time during variable matching.
-  - ![Enable_YoFuzzy_Search_Example](https://github.com/ihmcrobotics/simulation-construction-set-2/assets/15932806/63c01a8f-f078-4866-be45-16648f45e3b2)
-Enable Physio Search example.
+- **Enable Fuzzy YoSearch**: Adds robustness to searching for variables when loading a configuration file. If a variable got renamed or changed registry, the fuzzy search will attempt to retrieve it. Note that this can add significant computation time when loading a configuration file, this is why it is disabled by default.
+  - ![Enable_Fuzzy_YoSearch_Example](https://github.com/ihmcrobotics/simulation-construction-set-2/assets/15932806/63c01a8f-f078-4866-be45-16648f45e3b2)
+Enable Fuzzy YoSearch example.
 
 - **Internal Variables of SCS2**: Mostly useful during simulations to show SCS2's internal variables.
 - **Number Precision**: Controls the precision of numbers displayed in charts, specifically the number of decimals.
@@ -20,7 +19,7 @@ Enable Physio Search example.
 
 ## Advanced Controls
 - **Flush Buffer & Crop In/Out**: Manages data of interest within specified endpoints, allowing for data outside the in and out points to be discarded.
-  - *Placeholder for screenshot*: Flush Buffer and Crop In/Out.
+  - ![Flush_Buffer_and_Crop_In_Out](https://github.com/ihmcrobotics/simulation-construction-set-2/assets/15932806/0dea4eda-8ce6-49cd-bcf4-6ce32c870567) Flush Buffer and Crop In/Out.
 
 - **Composite Charts**: (Brief mention, detailed explanation reserved for a separate video.)
 - **Loading and Saving Chart Configurations**: Discusses how to manage chart settings for ease of reuse.
