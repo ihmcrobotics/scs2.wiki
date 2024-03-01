@@ -3,11 +3,7 @@
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/YoVariable">YoVariables</a>
   <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/GUI-controls">GUI Controls</a>
     <ul>
-      <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Main-window">Main window</a>
-        <ul>
-          <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Side-pane">Side pane</a>
-        </ul>
-      </li>
+      <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/General-Controls">Main window</a>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Session-controls">Session controls</a>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/Menu-bar">Menu bar</a>
       <li><a href="https://github.com/ihmcrobotics/simulation-construction-set-2/wiki/2D-plotter-navigation">2D navigation</a>
