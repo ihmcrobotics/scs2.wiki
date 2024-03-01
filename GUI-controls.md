@@ -1,1 +1,0 @@
-This section covers the main controls offered in the GUI of SCS 2, going from menus, search tools, to navigation.
